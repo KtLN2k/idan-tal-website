@@ -1,0 +1,27 @@
+name = "idan-tal-booking"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Fill database_id after: wrangler d1 create idan-tal-booking
+[[d1_databases]]
+binding = "DB"
+database_name = "idan-tal-booking"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+TIMEZONE = "Asia/Jerusalem"
+SHOP_NAME = "עידן טל"
+SHOP_PHONE_E164 = "972504939639"
+# Public site origin(s), comma separated. Tighten before launch.
+ALLOWED_ORIGINS = "https://ktln2k.github.io,http://localhost:8787,http://127.0.0.1:5500"
+
+# Cron: expire holds, send due reminders, drain outbox (WhatsApp/Google), pull Google busy.
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Secrets (wrangler secret put ...), never commit values:
+# ADMIN_TOKEN, TOKEN_SECRET,
+# GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN, GOOGLE_CALENDAR_ID
+# WHATSAPP_TOKEN, WHATSAPP_PHONE_NUMBER_ID, WHATSAPP_VERIFY_TOKEN

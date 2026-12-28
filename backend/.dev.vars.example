@@ -1,0 +1,10 @@
+ADMIN_TOKEN=change-me-long-random
+TOKEN_SECRET=change-me-long-random
+# Optional until Idan connects them:
+# GOOGLE_CLIENT_ID=
+# GOOGLE_CLIENT_SECRET=
+# GOOGLE_REFRESH_TOKEN=
+# GOOGLE_CALENDAR_ID=
+# WHATSAPP_TOKEN=
+# WHATSAPP_PHONE_NUMBER_ID=
+# WHATSAPP_VERIFY_TOKEN=
