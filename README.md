@@ -9,7 +9,15 @@ Static site: open `index.html` or serve the folder with any static host (GitHub 
   - **Rubik** 300–900 — headlines (half light 300 / half black 900, gold accent), buttons, UI labels
   - **Heebo** 100–900 — body text
 
+## Design
+- Official logo from idan-tal.co.il (header, booking drawer, footer, favicon)
+- No emojis — inline SVG icons only (Lucide/Feather style)
+- Solid-color square buttons with sharp corners; round floating "קבע תור" button
+- Smooth scroll, staggered fade-in on scroll, animated menu/accordions,
+  hero parallax; all respect `prefers-reduced-motion`
+
 ## Booking flow
+Opens in a side drawer (floating round button, nav, hero, service cards).
 5 steps: service → barber → date (Mon/Sat closed) → time → details.
 Ends with a ready-made WhatsApp message to the shop (050-493-9639),
 an .ics calendar download, and a copyable summary.
